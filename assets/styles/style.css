@@ -1,0 +1,209 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+
+	font-family: 'Quicksand', serif;
+	font-optical-sizing: auto;
+}
+
+h2,
+h3 {
+	color: #0c3f31;
+	border-bottom: 4px solid #fd8d14;
+	display: inline-block;
+	padding: 5px;
+
+	font-family: 'Playfair Display', serif;
+	font-optical-sizing: auto;
+}
+
+header {
+	display: inline;
+}
+
+.jumbotron h1 {
+	font-family: 'Playfair Display', serif;
+	font-optical-sizing: auto;
+}
+
+.jumbotron {
+	background-color: #16432c;
+	padding: 20px;
+	font-size: 20px;
+	text-align: center;
+	color: #fd8d14;
+}
+
+.jumbotron p {
+	color: white;
+	font-weight: 380;
+}
+
+.navbar {
+	background-color: #0c3f31;
+	border-top: 3px solid #fd8d14;
+	width: 100%;
+	padding-block: 0.5rem;
+	box-shadow: 0 8px 9px 0 rgba(0, 0, 0, 0.2);
+
+	display: flex;
+	align-items: center;
+	margin-inline: auto;
+	position: sticky;
+	top: 0;
+	height: 100%;
+	overflow-x: hidden;
+}
+
+.navbar ul {
+	padding-block: 0;
+
+	display: flex;
+	align-items: center;
+	list-style-type: none;
+	gap: 2rem;
+}
+
+li a {
+	color: white;
+
+	text-decoration: none;
+	font-weight: 600;
+	padding: 8px 0;
+	transition: all 300ms;
+	border-bottom: #000000;
+}
+
+li a:hover {
+	border-bottom: 2px solid #fd8d14;
+	color: #fd8d14;
+}
+
+.logo-1 {
+	color: white;
+}
+
+.logo-2 {
+	color: red;
+}
+
+.idn {
+	font-size: 18px;
+	font-weight: bold;
+	padding: 1rem;
+
+	display: flex;
+	font-family: 'Playfair Display', serif;
+	font-optical-sizing: auto;
+}
+
+.image {
+	width: 100%;
+	max-height: 500px;
+
+	object-fit: cover;
+	object-position: center;
+}
+
+.card {
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+	border-radius: 5px;
+
+	padding: 20px;
+}
+
+#content {
+	flex: 5;
+
+	display: flex;
+	 flex-flow: column nowrap;
+	gap: 1rem 2rem;
+}
+
+aside {
+	flex: 1;
+}
+
+main {
+	padding: 20px;
+	display: flex;
+
+	gap: 1.5rem;
+}
+
+.profile header {
+	text-align: center;
+}
+
+.profile img {
+	max-width: 200px;
+	border: 2px solid #fd8d14;
+	padding: 1rem;
+	border-radius: 8px;
+	background-color: #0c3f31;
+}
+
+.profile table {
+	border: 2px solid #fd8d14;
+	padding: 5px;
+	border-radius: 8px;
+	background-color: #0c3f31;
+	color: white;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+footer {
+	padding: 15px;
+	color: white;
+	background-color: #0c3f31;
+
+	text-align: center;
+	font-weight: bold;
+}
+
+/* Perangkat dengan lebar layar 1200px dan di bawahnya */
+@media screen and (max-width: 1200px) {
+	main {
+		flex-flow: column nowrap;
+	}
+
+	main aside {
+		align-self: center;
+	}
+}
+
+/* Perangkat dengan lebar layar 768px dan di bawahnya */
+@media screen and (max-width: 768px) {
+	main aside {
+		align-self: stretch;
+	}
+}
+
+/* Perangkat dengan lebar layar 507px dan dibawahnya */
+@media screen and (max-width: 507px) {
+	.idn {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.logo-1 {
+		color: red;
+	}
+
+	.logo-2 {
+		color: white;
+	}
+
+	.navbar ul {
+		gap: 1rem;
+		justify-content: center;
+		padding: 5px;
+	}
+}
